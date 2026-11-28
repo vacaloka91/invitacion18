@@ -12,8 +12,8 @@ const DATOS_EVENTO_CUMPLE = {
   titulo: "18 de Valentín",
   descripcion: "Quincho con pileta, asi que lleva: ropa de baño, protector solar y toallón. Se puede llevar alcohol pero no te zarpes",
   ubicacion: "Calle Champagnat Nte., El Challao",
-  inicioUTC: "20260926T160000Z",
-  finUTC: "20260926T210000Z",
+  inicioUTC: "20261206T140000Z",
+  finUTC: "20261206T230000Z",
 };
 
 function crearEnlaceGoogleCalendar() {

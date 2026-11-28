@@ -12,7 +12,7 @@
 const WHATSAPP_NUMBER = "542617679320";
 
 // Fecha y hora exacta del inicio de la celebración
-const FECHA_CELEBRACION = new Date("2026-12-06T12:00:00-03:00").getTime();
+const FECHA_CELEBRACION = new Date("2026-12-06T11:00:00-03:00").getTime();
 
 // Mensajes de confirmación según la opción elegida por el invitado en el formulario
 const MENSAJES_RSVP = {
