@@ -9,16 +9,16 @@
  */
 
 // Número de WhatsApp del cumpleañero (código de país + número, sin signos ni espacios)
-const WHATSAPP_NUMBER = "56936834818";
+const WHATSAPP_NUMBER = "542617679320";
 
 // Fecha y hora exacta del inicio de la celebración
-const FECHA_CELEBRACION = new Date("2026-09-26T13:00:00-03:00").getTime();
+const FECHA_CELEBRACION = new Date("2026-12-06T12:00:00-03:00").getTime();
 
 // Mensajes de confirmación según la opción elegida por el invitado en el formulario
 const MENSAJES_RSVP = {
-  si:    "¡Sí, asistiré a la celebración! Nos vemos el sábado 26.",
-  no:    "No podré ir esta vez. Espero que pases un excelente cumpleaños.",
-  tarde: "¡Sí iré!, pero llegaré un poco tarde. Guárdame un pedazo de torta."
+  si:    "¡Sí, si voyyy!!",
+  no:    "No voy, la proxíma será. Gracias por la invitación",
+  tarde: "Llego un poco tarde. Guárdame torta."
 };
 
 // Clave de almacenamiento local (solo para rastrear las reservas propias del dispositivo)

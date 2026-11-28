@@ -32,7 +32,7 @@ function iniciarFormularioRSVP() {
     }
 
     const textoRespuesta = MENSAJES_RSVP[opcion];
-    const mensajeBase    = `Hola Bastián, soy ${nombre}. Confirmo mi respuesta: ${textoRespuesta}`;
+    const mensajeBase    = `Hola valen, soy ${nombre}. Confirmo que: ${textoRespuesta}`;
     const mensajeCodificado = encodeURIComponent(mensajeBase);
     const urlWhatsApp    = `https://wa.me/${WHATSAPP_NUMBER}?text=${mensajeCodificado}`;
 
