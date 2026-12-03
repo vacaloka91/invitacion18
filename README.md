@@ -5,7 +5,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/es/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-Una aplicación web moderna, interactiva y de estética premium desarrollada para la celebración del 26º cumpleaños de **Bastián**. Incluye cuenta regresiva en tiempo real, reproductor de música flotante, un quiz dinámico de recomendación, un catálogo interactivo de regalos con reserva local, integración con Google Calendar/iCal y envío de confirmaciones mediante WhatsApp.
+Invitación web para la celebración de los 18 de Valen. Incluye cuenta regresiva, reproductor de música, integración con Google Calendar/iCal, ubicación y confirmación de asistencia por WhatsApp.
 
 ---
 
@@ -13,17 +13,11 @@ Una aplicación web moderna, interactiva y de estética premium desarrollada par
 
 - ⏳ **Cuenta Regresiva en Tiempo Real**: Sincronizada con la fecha y hora exacta del evento (`26 de Septiembre de 2026, 13:00 hrs`). Presente en el *Hero* y en la sección informativa.
 - 🎵 **Reproductor de Música Flotante**: Permite reproducir música de fondo (*Jazz Sax*) con control flotante y persistencia de preferencia en el navegador.
-- 🎮 **Quiz Interactivo (4 Preguntas)**: Un divertido test que analiza las respuestas de los invitados y desbloquea el catálogo recomendándoles la categoría de regalos más afin.
-- 🎁 **Catálogo de Regalos & Sistema de Reservas**:
-  - Organizado por categorías (*Mate*, *Café*, *Deporte*, *Música*, *Tecnología* y *Extras*).
-  - Enlaces de referencia directa a tiendas (Mercado Libre, Paris, Falabella, Audiomúsica, etc.).
-  - Sistema de **reserva dinámica global** sincronizada con JSONBin y seguimiento local en `localStorage`.
 - 📅 **Integración con Calendarios**:
   - Enlace rápido a **Google Calendar**.
   - Generación y descarga directa de archivo `.ics` para **iCal / Apple / Outlook Calendar**.
 - 📍 **Ubicación & Google Maps**: Dirección del evento y acceso rápido con un clic a la ubicación exacta en Google Maps.
 - 💬 **Confirmación de Asistencia (RSVP)**: Formulario interactivo que genera un mensaje personalizado preformateado para enviar directamente por **WhatsApp**.
-- 💳 **Información Bancaria (`datos_cuenta.html`)**: Página dedicada para aquellos invitados que prefieran realizar un aporte en dinero.
 - 🎊 **Efectos Visuales & Confeti**: Animación fluida de serpentinas y confeti dorado en `<canvas>`.
 - 📱 **Diseño 100% Responsivo**: Adaptado perfectamente para celulares, tablets y computadores con un elegante tema oscuro (*Dark Mode*) y acentos dorados y púrpuras.
 
@@ -34,7 +28,6 @@ Una aplicación web moderna, interactiva y de estética premium desarrollada par
 ```text
 MiCumple/
 ├── index.html              # Página principal de la invitación
-├── datos_cuenta.html       # Vista con los datos bancarios para aportes
 ├── .gitignore              # Archivos excluidos del control de versiones
 ├── LICENSE                 # Licencia MIT de código abierto
 ├── README.md               # Documentación general del proyecto
@@ -45,12 +38,10 @@ MiCumple/
 │   ├── main.js             # Punto de entrada inicial e interacción global
 │   ├── countdown.js        # Lógica del temporizador de cuenta regresiva
 │   ├── music.js            # Control del reproductor audio flotante
-│   ├── quiz.js / regalos.js # Lógica del Quiz y sistema de reservas de regalos
 │   ├── rsvp.js             # Lógica de confirmación de asistencia vía WhatsApp
 │   ├── calendar.js         # Generador de enlaces y archivo .ics para calendarios
 │   ├── confetti.js         # Sistema de partículas e interacción de confeti
-│   └── utilidades.js       # Funciones auxiliares y herramientas comunes
-├── img/                    # Imágenes de referencias de regalos y assets visuales
+├── img/                    # Recursos visuales
 └── music/                  # Pistas de audio en formato MP3 para la música de fondo
 ```
 
@@ -62,8 +53,6 @@ MiCumple/
 - **CSS3**: Diseño en grid, flexbox, variables CSS, animaciones de alto rendimiento y estética de vidrio (*glassmorphism*).
 - **JavaScript (ES6+)**: Arquitectura modular orientada a eventos, manipulación del DOM y uso de `localStorage`.
 - **FontAwesome 6**: Iconografía vectorial moderna para acentos visuales.
-
-> **Seguridad:** el navegador usa una clave de acceso de JSONBin limitada a lectura y actualización. La clave maestra de la cuenta nunca debe guardarse en el repositorio ni enviarse al navegador.
 
 ---
 

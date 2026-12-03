@@ -12,8 +12,6 @@
  *  - rsvp.js       → Formulario de confirmación de asistencia
  *  - calendar.js   → Sistema de recordatorio al calendario
  *  - confetti.js   → Animación de serpentinas y confeti
- *  - regalos.js    → Quiz interactivo y reserva de regalos
- *  - utilidades.js → Funciones globales de apoyo
  * -------------------------------------------------
  */
 
@@ -36,8 +34,6 @@ document.addEventListener("DOMContentLoaded", () => {
   iniciarFormularioRSVP();
   iniciarCalendario();
   iniciarConfeti();
-  iniciarQuiz();
-  iniciarSistemaReservas();
   mostrarAvisoCelular();
 });
 

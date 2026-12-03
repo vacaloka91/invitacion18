@@ -21,16 +21,6 @@ const MENSAJES_RSVP = {
   tarde: "Llego un poco tarde. Guárdame torta."
 };
 
-// Clave de almacenamiento local (solo para rastrear las reservas propias del dispositivo)
-const CLAVE_MIS_RESERVAS = "bastian_my_reserved_gifts_v3";
-
-// Configuración de JSONBin.io — Base de datos en la nube compartida entre todos los dispositivos.
-// Esta es una clave de acceso pública y limitada exclusivamente a leer/actualizar bins.
-// Nunca colocar aquí una clave maestra ni otra credencial administrativa.
-const JSONBIN_BIN_ID     = "6a7f18afda38895dfee49a07";
-const JSONBIN_ACCESS_KEY = "$2a$10$JLMSvJel2baICwQSycpjHe3AbS68JOA8rQ4He4oZN7lqNfz2kYVSC";
-const JSONBIN_URL        = `https://api.jsonbin.io/v3/b/${JSONBIN_BIN_ID}`;
-
 // Cantidad de partículas de confeti que caen en el fondo
 const CANTIDAD_PARTICULAS = 45;
 
